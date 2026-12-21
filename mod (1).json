@@ -1,0 +1,36 @@
+{
+  "geode": "4.0.0",
+  "gd": {
+    "win": "2.2074",
+    "android": "2.2074",
+    "mac": "2.2074"
+  },
+  "id": "bro.megahack",
+  "name": "Bro Megahack",
+  "version": "v0.2.0",
+  "developer": "bro",
+  "description": "Noclip, speedhack, icon unlock, safe mode, pause-menu controls",
+  "settings": {
+    "noclip": { "type": "bool", "name": "Noclip", "default": false },
+    "speed": {
+      "type": "float",
+      "name": "Speed",
+      "default": 1.0,
+      "min": 0.1,
+      "max": 5.0,
+      "control": { "slider": true }
+    },
+    "unlock-all": {
+      "type": "bool",
+      "name": "Unlock All Icons & Colors",
+      "description": "Client-side unlock of icons and colors (restart the menu to refresh).",
+      "default": false
+    },
+    "safe-mode": {
+      "type": "bool",
+      "name": "Safe Mode",
+      "description": "Blocks level completion while noclip or speed != 1 is active.",
+      "default": true
+    }
+  }
+}
